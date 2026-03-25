@@ -60,6 +60,22 @@ python excel_automation.py
 
 ---
 
+
+## 4️⃣ Program do nauki języka niemieckiego (klasa 1)
+
+**Description:**
+Interaktywny program w Pythonie dla dzieci z klasy 1. Zawiera krótkie lekcje słówek i quizy utrwalające.
+
+### 🔹 Technologies Used:
+- Python 🐍
+
+### 🔹 How to Run:
+```bash
+python My-AI-Projects/german_grade1_program.py
+```
+
+---
+
 ## 🚀 How to Use This Repository
 
 1. Clone the repository:
